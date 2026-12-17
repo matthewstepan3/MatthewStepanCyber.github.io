@@ -1,0 +1,46 @@
+# Update the values below before publishing.
+title: "Matthew Stepan | Military Leadership to Cybersecurity"
+name: "Matthew Stepan"
+description: "A professional portfolio highlighting military leadership, developing IT and cybersecurity skills, technical projects, and professional writing."
+url: "" # Example: https://yourusername.github.io
+baseurl: "" # Leave blank for a username.github.io repository
+repository: "YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME.github.io"
+
+remote_theme: "mmistakes/minimal-mistakes@4.24.0"
+minimal_mistakes_skin: "dark"
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
+  - jekyll-sitemap
+  - jekyll-feed
+
+markdown: kramdown
+permalink: /:categories/:title/
+timezone: America/Chicago
+
+include:
+  - _pages
+
+author:
+  name: "Matthew Stepan"
+  bio: "U.S. Army veteran transitioning military leadership experience into the information technology and cybersecurity fields."
+  location: "Texas"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/YOUR-GITHUB-USERNAME"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/YOUR-LINKEDIN-PROFILE/"
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      read_time: false
+      comments: false
+      share: false

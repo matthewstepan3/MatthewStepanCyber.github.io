@@ -1,0 +1,11 @@
+main:
+  - title: "About"
+    url: /about/
+  - title: "Skills"
+    url: /skills/
+  - title: "Projects"
+    url: /projects/
+  - title: "Writing"
+    url: /writing/
+  - title: "Resume"
+    url: /resume/
